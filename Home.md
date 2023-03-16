@@ -1,3 +1,6 @@
 # Welcome to the avengers wiki!
 
-Guia de Git con los personajes de avengers by Fernando Herrera.
+Guía de Git con los personajes de avengers by Fernando Herrera.
+
+### Para mas información 
+Escriba aquí
